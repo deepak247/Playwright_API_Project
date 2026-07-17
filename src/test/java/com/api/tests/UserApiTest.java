@@ -40,55 +40,55 @@ public class UserApiTest extends BaseTest {
         Assert.assertFalse(body.getData().isEmpty(), "User list should not be empty");
     }
 
-//    @Test(description = "GET single user by id returns 200 and correct user")
-//    public void testGetSingleUser() {
-//        int userId = 2;
-//        APIResponse response = userApi.getUserById(userId);
-//
-//        Assert.assertEquals(response.status(), 200, "Expected HTTP 200 for existing user");
-//
-//        SingleUserResponse body = gson.fromJson(response.text(), SingleUserResponse.class);
-//
-//        Assert.assertEquals(body.getData().getId(), userId, "Returned user id should match requested id");
-//        Assert.assertNotNull(body.getData().getEmail(), "User email should not be null");
-//    }
-//
-//    @Test(description = "GET a non-existent user returns 404")
-//    public void testGetUserNotFound() {
-//        APIResponse response = userApi.getUserById(999);
-//
-//        Assert.assertEquals(response.status(), 404, "Expected HTTP 404 for non-existent user");
-//    }
-//
-//    @Test(description = "POST creates a new user and returns 201")
-//    public void testCreateUser() {
-//        APIResponse response = userApi.createUser("John Doe", "QA Engineer");
-//
-//        Assert.assertEquals(response.status(), 201, "Expected HTTP 201 when creating a user");
-//
-//        CreateUserResponse body = gson.fromJson(response.text(), CreateUserResponse.class);
-//
-//        Assert.assertEquals(body.getName(), "John Doe");
-//        Assert.assertEquals(body.getJob(), "QA Engineer");
-//        Assert.assertNotNull(body.getId(), "Created user should have an id");
-//    }
-//
-//    @Test(description = "PUT updates an existing user and returns 200")
-//    public void testUpdateUser() {
-//        APIResponse response = userApi.updateUser(2, "John Doe", "Senior QA Engineer");
-//
-//        Assert.assertEquals(response.status(), 200, "Expected HTTP 200 when updating a user");
-//
-//        UpdateUserResponse body = gson.fromJson(response.text(), UpdateUserResponse.class);
-//
-//        Assert.assertEquals(body.getJob(), "Senior QA Engineer");
-//        Assert.assertNotNull(body.getUpdatedAt(), "Update response should include updatedAt timestamp");
-//    }
-//
-//    @Test(description = "DELETE removes a user and returns 204")
-//    public void testDeleteUser() {
-//        APIResponse response = userApi.deleteUser(2);
-//
-//        Assert.assertEquals(response.status(), 204, "Expected HTTP 204 when deleting a user");
-//    }
+    @Test(description = "GET single user by id returns 200 and correct user")
+    public void testGetSingleUser() {
+        int userId = 2;
+        APIResponse response = userApi.getUserById(userId);
+
+        Assert.assertEquals(response.status(), 200, "Expected HTTP 200 for existing user");
+
+        SingleUserResponse body = gson.fromJson(response.text(), SingleUserResponse.class);
+
+        Assert.assertEquals(body.getData().getId(), userId, "Returned user id should match requested id");
+        Assert.assertNotNull(body.getData().getEmail(), "User email should not be null");
+    }
+
+    @Test(description = "GET a non-existent user returns 404")
+    public void testGetUserNotFound() {
+        APIResponse response = userApi.getUserById(999);
+
+        Assert.assertEquals(response.status(), 404, "Expected HTTP 404 for non-existent user");
+    }
+
+    @Test(description = "POST creates a new user and returns 201")
+    public void testCreateUser() {
+        APIResponse response = userApi.createUser("John Doe", "QA Engineer");
+
+        Assert.assertEquals(response.status(), 201, "Expected HTTP 201 when creating a user");
+
+        CreateUserResponse body = gson.fromJson(response.text(), CreateUserResponse.class);
+
+        Assert.assertEquals(body.getName(), "John Doe");
+        Assert.assertEquals(body.getJob(), "QA Engineer");
+        Assert.assertNotNull(body.getId(), "Created user should have an id");
+    }
+
+    @Test(description = "PUT updates an existing user and returns 200")
+    public void testUpdateUser() {
+        APIResponse response = userApi.updateUser(2, "John Doe", "Senior QA Engineer");
+
+        Assert.assertEquals(response.status(), 200, "Expected HTTP 200 when updating a user");
+
+        UpdateUserResponse body = gson.fromJson(response.text(), UpdateUserResponse.class);
+
+        Assert.assertEquals(body.getJob(), "Senior QA Engineer");
+        Assert.assertNotNull(body.getUpdatedAt(), "Update response should include updatedAt timestamp");
+    }
+
+    @Test(description = "DELETE removes a user and returns 204")
+    public void testDeleteUser() {
+        APIResponse response = userApi.deleteUser(2);
+
+        Assert.assertEquals(response.status(), 204, "Expected HTTP 204 when deleting a user");
+    }
 }
