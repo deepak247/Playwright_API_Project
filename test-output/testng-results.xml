@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-07-17T15:32:24 IST" name="API Automation Suite" finished-at="2026-07-17T15:32:30 IST" duration-ms="6280">
+    <groups>
+    </groups>
+    <test started-at="2026-07-17T15:32:24 IST" name="User API Tests" finished-at="2026-07-17T15:32:30 IST" duration-ms="6280">
+      <class name="com.api.tests.UserApiTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.api.tests.UserApiTest@38102d01]" started-at="2026-07-17T15:32:22 IST" name="setUp" finished-at="2026-07-17T15:32:24 IST" duration-ms="2039" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCreateUser()[pri:0, instance:com.api.tests.UserApiTest@38102d01]" started-at="2026-07-17T15:32:24 IST" name="testCreateUser" description="POST creates a new user and returns 201" finished-at="2026-07-17T15:32:29 IST" duration-ms="4656" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateUser -->
+        <test-method signature="testDeleteUser()[pri:0, instance:com.api.tests.UserApiTest@38102d01]" started-at="2026-07-17T15:32:29 IST" name="testDeleteUser" description="DELETE removes a user and returns 204" finished-at="2026-07-17T15:32:29 IST" duration-ms="249" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeleteUser -->
+        <test-method signature="testGetSingleUser()[pri:0, instance:com.api.tests.UserApiTest@38102d01]" started-at="2026-07-17T15:32:29 IST" name="testGetSingleUser" description="GET single user by id returns 200 and correct user" finished-at="2026-07-17T15:32:29 IST" duration-ms="298" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetSingleUser -->
+        <test-method signature="testGetUserNotFound()[pri:0, instance:com.api.tests.UserApiTest@38102d01]" started-at="2026-07-17T15:32:29 IST" name="testGetUserNotFound" description="GET a non-existent user returns 404" finished-at="2026-07-17T15:32:30 IST" duration-ms="263" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUserNotFound -->
+        <test-method signature="testGetUsersList()[pri:0, instance:com.api.tests.UserApiTest@38102d01]" started-at="2026-07-17T15:32:30 IST" name="testGetUsersList" description="GET list of users returns 200 and a non-empty list" finished-at="2026-07-17T15:32:30 IST" duration-ms="265" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUsersList -->
+        <test-method signature="testUpdateUser()[pri:0, instance:com.api.tests.UserApiTest@38102d01]" started-at="2026-07-17T15:32:30 IST" name="testUpdateUser" description="PUT updates an existing user and returns 200" finished-at="2026-07-17T15:32:30 IST" duration-ms="493" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUpdateUser -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.api.tests.UserApiTest@38102d01]" started-at="2026-07-17T15:32:30 IST" name="tearDown" finished-at="2026-07-17T15:32:30 IST" duration-ms="18" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.api.tests.UserApiTest -->
+    </test> <!-- User API Tests -->
+  </suite> <!-- API Automation Suite -->
+</testng-results>
