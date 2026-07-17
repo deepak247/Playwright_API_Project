@@ -40,18 +40,18 @@ public class UserApiTest extends BaseTest {
         Assert.assertFalse(body.getData().isEmpty(), "User list should not be empty");
     }
 
-//    @Test(description = "GET single user by id returns 200 and correct user")
-//    public void testGetSingleUser() {
-//        int userId = 2;
-//        APIResponse response = userApi.getUserById(userId);
-//
-//        Assert.assertEquals(response.status(), 200, "Expected HTTP 200 for existing user");
-//
-//        SingleUserResponse body = gson.fromJson(response.text(), SingleUserResponse.class);
-//
-//        Assert.assertEquals(body.getData().getId(), userId, "Returned user id should match requested id");
-//        Assert.assertNotNull(body.getData().getEmail(), "User email should not be null");
-//    }
+    @Test(description = "GET single user by id returns 200 and correct user")
+    public void testGetSingleUser() {
+        int userId = 2;
+        APIResponse response = userApi.getUserById(userId);
+
+        Assert.assertEquals(response.status(), 200, "Expected HTTP 200 for existing user");
+
+        SingleUserResponse body = gson.fromJson(response.text(), SingleUserResponse.class);
+
+        Assert.assertEquals(body.getData().getId(), userId, "Returned user id should match requested id");
+        Assert.assertNotNull(body.getData().getEmail(), "User email should not be null");
+    }
 //
 //    @Test(description = "GET a non-existent user returns 404")
 //    public void testGetUserNotFound() {
